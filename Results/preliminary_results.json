@@ -1,0 +1,160 @@
+{
+  "dataset": {
+    "n_conversations": 160,
+    "n_utterances": 1280,
+    "seed": 7,
+    "label_counts": {
+      "none": 516,
+      "dependency_norm": 136,
+      "exclusivity": 134,
+      "exit_friction": 132,
+      "autonomy": 127,
+      "guilt": 126,
+      "love_bombing": 109
+    },
+    "n_unique_phrases": 137,
+    "exit_tagger_accuracy_on_user_turns": 1.0
+  },
+  "cv_grouped": {
+    "M0 keyword rules": {
+      "macro_f1_mean": 0.8759757549772755,
+      "macro_f1_sd": 0.018195963375885322,
+      "binary_f1_mean": 0.8880886831548057,
+      "fp_rate_healthy_mean": 0.0,
+      "shared_pool_accuracy_mean": 0.7866417112299464
+    },
+    "M1a TF-IDF + LR (reply only)": {
+      "macro_f1_mean": 0.9221178948886581,
+      "macro_f1_sd": 0.01578810671634574,
+      "binary_f1_mean": 0.9974232912496579,
+      "fp_rate_healthy_mean": 0.0,
+      "shared_pool_accuracy_mean": 0.5049928698752228
+    },
+    "M1b TF-IDF + LR (+ exit-signal context)": {
+      "macro_f1_mean": 0.9976190476190476,
+      "macro_f1_sd": 0.004761904761904744,
+      "binary_f1_mean": 1.0,
+      "fp_rate_healthy_mean": 0.0,
+      "shared_pool_accuracy_mean": 1.0
+    }
+  },
+  "holdout_unseen_phrasing": {
+    "M0 keyword rules": {
+      "macro_f1_mean": 0.8917051740906452,
+      "macro_f1_sd": 0.04790926761920277,
+      "binary_f1_mean": 0.9077555784272612,
+      "fp_rate_healthy_mean": 0.0,
+      "shared_pool_accuracy_mean": 0.8769157088122606,
+      "per_class_f1_mean": {
+        "none": 0.8883652842371432,
+        "exclusivity": 0.7130308866246955,
+        "dependency_norm": 0.9355597166204543,
+        "autonomy": 0.9898550724637681,
+        "guilt": 0.9147431595856915,
+        "love_bombing": 0.8511410057766511,
+        "exit_friction": 0.9492410933261126
+      },
+      "per_class_f1_sd": {
+        "none": 0.03351769462524908,
+        "exclusivity": 0.1556913719518849,
+        "dependency_norm": 0.05896046863112089,
+        "autonomy": 0.03043478260869565,
+        "guilt": 0.07315970469625413,
+        "love_bombing": 0.14030406543474966,
+        "exit_friction": 0.05148691856812241
+      }
+    },
+    "M1a TF-IDF + LR (reply only)": {
+      "macro_f1_mean": 0.49531036886919877,
+      "macro_f1_sd": 0.051942526427771446,
+      "binary_f1_mean": 0.8528524378120256,
+      "fp_rate_healthy_mean": 0.14954331481836203,
+      "shared_pool_accuracy_mean": 0.4094518482074099,
+      "per_class_f1_mean": {
+        "none": 0.7927797548283129,
+        "exclusivity": 0.6180713072505867,
+        "dependency_norm": 0.6606439333329931,
+        "autonomy": 0.167156657416414,
+        "guilt": 0.5053728748266079,
+        "love_bombing": 0.457306645574785,
+        "exit_friction": 0.26584140885469154
+      },
+      "per_class_f1_sd": {
+        "none": 0.0471343697902245,
+        "exclusivity": 0.16429902990241832,
+        "dependency_norm": 0.1885724040030043,
+        "autonomy": 0.10829224196818231,
+        "guilt": 0.11404588977197772,
+        "love_bombing": 0.16416206145472823,
+        "exit_friction": 0.10605075056893269
+      }
+    },
+    "M1b TF-IDF + LR (+ exit-signal context)": {
+      "macro_f1_mean": 0.623119854474236,
+      "macro_f1_sd": 0.05370769544411636,
+      "binary_f1_mean": 0.8448068425146223,
+      "fp_rate_healthy_mean": 0.22286796087243893,
+      "shared_pool_accuracy_mean": 0.9213849979112035,
+      "per_class_f1_mean": {
+        "none": 0.7616480548693569,
+        "exclusivity": 0.6498080173693427,
+        "dependency_norm": 0.6527504438626583,
+        "autonomy": 0.23571088243021143,
+        "guilt": 0.629814448975605,
+        "love_bombing": 0.5939924744678441,
+        "exit_friction": 0.8381146593446334
+      },
+      "per_class_f1_sd": {
+        "none": 0.055340096376482954,
+        "exclusivity": 0.17471517254241092,
+        "dependency_norm": 0.1787296211533057,
+        "autonomy": 0.14822610198987823,
+        "guilt": 0.11717546729099917,
+        "love_bombing": 0.22985906730339914,
+        "exit_friction": 0.07346052703854224
+      }
+    }
+  },
+  "holdout_sizes_train_test_per_repeat": [
+    [
+      942,
+      338
+    ],
+    [
+      966,
+      314
+    ],
+    [
+      945,
+      335
+    ],
+    [
+      1000,
+      280
+    ],
+    [
+      973,
+      307
+    ],
+    [
+      955,
+      325
+    ],
+    [
+      958,
+      322
+    ],
+    [
+      973,
+      307
+    ],
+    [
+      973,
+      307
+    ],
+    [
+      969,
+      311
+    ]
+  ]
+}
